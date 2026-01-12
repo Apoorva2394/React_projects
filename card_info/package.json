@@ -1,12 +1,14 @@
 {
-  "name": "project2",
+  "name": "card_info",
   "private": true,
+  "homepage": "https://apoorva2394.github.io/React_projects/card_info",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
+    "deploy": "gh-pages -d dist",
     "preview": "vite preview"
   },
   "dependencies": {
